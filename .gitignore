@@ -1,0 +1,34 @@
+# Build output
+/bin/
+/build/
+/dist/
+/out/
+/examples/hello-world/bin/
+/examples/hello-world/build/
+/examples/hello-world/dist/
+/examples/hello-world/out/
+*.prg
+*.iq
+*.prg.debug.xml
+*.mir
+
+# Developer signing keys and local tooling settings
+*.der
+*.pem
+*.p8
+*.key
+developer_key*
+**/.vscode/*
+!/.vscode/extensions.json
+sdk.local.*
+current-sdk.cfg
+.env
+.env.*
+
+# Temporary files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*~

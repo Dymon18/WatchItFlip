@@ -1,0 +1,5 @@
+<drawables>
+    <bitmap id="LauncherIcon" filename="launcher.png"/>
+    <bitmap id="Heads" filename="heads.png"/>
+    <bitmap id="Tails" filename="tails.png"/>
+</drawables>
