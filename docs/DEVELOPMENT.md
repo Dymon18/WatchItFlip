@@ -78,10 +78,12 @@ git push
 - `source/WatchItFlipApp.mc` handles lifecycle, seeding Garmin's pseudo-random generator, and input dispatch.
 - `source/CoinFlip.mc` samples a random bit when a new flip starts and tracks a four-second ease-out independently of redraws.
 - `source/WatchItFlipView.mc` renders the coin's changing height, the edge and glint, and the result. After the first animation frame, drawing clears only the coin region. A 40 ms timer runs during the flip and stops on completion or Back. The short result vibration respects the watch's vibration setting.
-- `resources/drawables` contains the optimized cartoon faces and launcher icon. `examples/hello-world` is a separate Watch App with its own manifest and app ID.
+- `resources/drawables` contains the optimized cartoon faces and launcher icon. The coin is drawn up to 260 px across on the Venu 3S's 390 px screen.
+- `resources/fonts` contains the anti-aliased Expletus Sans Bold bitmap fonts for the on-watch labels and Dy signature. Each atlas includes the glyphs its labels use. Regenerate the atlas for the relevant size if a new label needs additional characters. [Font source](https://github.com/googlefonts/Expletus-Sans) · [SIL Open Font License](../resources/fonts/OFL.txt)
+- `examples/hello-world` is a separate Watch App with its own manifest and app ID.
 
 ## Artwork and limitations
 
-The watch faces are original cartoon interpretations. The design combines a coral flower and hand-lettered 50 SEN on one face with an olive vine on the other. The project uses Garmin's built-in font for the separate Dy signature. [Bank Negara Malaysia coin reference](https://www.bnm.gov.my/-/currency/coins/50sen) · [BNM reproduction guidelines](https://www.bnm.gov.my/documents/20124/39730/en_reproduction_guide.pdf) · [BNM website image terms](https://www.bnm.gov.my/terms-of-use)
+The watch faces are original cartoon interpretations. The design combines a coral flower and hand-lettered 50 SEN on one face with an olive vine on the other. [Bank Negara Malaysia coin reference](https://www.bnm.gov.my/-/currency/coins/50sen) · [BNM reproduction guidelines](https://www.bnm.gov.my/documents/20124/39730/en_reproduction_guide.pdf) · [BNM website image terms](https://www.bnm.gov.my/terms-of-use)
 
 Build and simulator validation used Connect IQ SDK 9.3.0 and Java 21. Physical watch performance, haptics, USB installation, and Garmin Store review require separate checks.

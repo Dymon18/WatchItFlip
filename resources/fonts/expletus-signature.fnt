@@ -1,0 +1,6 @@
+info face="Expletus Sans" size=20 bold=1 italic=0 charset="" unicode=1 stretchH=100 smooth=1 aa=1 padding=0,0,0,0 spacing=1,1 outline=0
+common lineHeight=28 base=21 scaleW=128 scaleH=128 pages=1 packed=0 alphaChnl=1 redChnl=0 greenChnl=0 blueChnl=0
+page id=0 file="expletus-signature.png"
+chars count=2
+char id=68 x=1 y=1 width=15 height=15 xoffset=0 yoffset=6 xadvance=15 page=0 chnl=15
+char id=121 x=18 y=1 width=12 height=16 xoffset=0 yoffset=10 xadvance=12 page=0 chnl=15

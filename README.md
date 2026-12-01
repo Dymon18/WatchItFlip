@@ -1,9 +1,9 @@
 # WatchItFlip
 
-A four-second coin flip for the French Grey Garmin Venu 3S. The round AMOLED screen frames two gold cartoon faces. The coral hibiscus with **50 SEN** is heads, and the curling vine is tails. Tap the coin or press the upper-right button to flip. The result stays on screen, and the French-grey **Dy** signature stays in place throughout the animation.
+A four-second coin flip for the French Grey Garmin Venu 3S. The round AMOLED screen frames two gold cartoon faces. The coral hibiscus with **50 SEN** is heads, and the curling vine is tails. Tap the coin or press the upper-right button to flip. The result stays on screen in pastel orange for **HEADS** or pastel blue for **TAILS**. The soft grey **Dy** signature stays in place throughout the animation.
 
 <p>
-  <img src="docs/preview.png" width="780" alt="WatchItFlip Venu 3S simulator screens showing the starting hibiscus coin, an edge-on flip, and the tails result">
+  <img src="docs/preview.png" width="780" alt="WatchItFlip Venu 3S simulator screens showing the starting hibiscus coin, a mid-flip frame, and the pastel orange heads and pastel blue tails results">
 </p>
 
 ## Run it from VS Code

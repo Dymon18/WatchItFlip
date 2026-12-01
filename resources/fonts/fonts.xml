@@ -1,0 +1,7 @@
+<resources>
+    <fonts>
+        <font id="DisplayLabels" filename="expletus-labels.fnt" antialias="true"/>
+        <font id="DisplayResult" filename="expletus-result.fnt" antialias="true"/>
+        <font id="DisplaySignature" filename="expletus-signature.fnt" antialias="true"/>
+    </fonts>
+</resources>
