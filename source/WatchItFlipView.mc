@@ -16,7 +16,7 @@ class WatchItFlipView extends WatchUi.View {
     private const SIGNATURE_COLOR = 0xBFC2BC;
     private const TEXT_COLOR = 0xF0F0EC;
     private const MUTED = 0x92969B;
-    private const FRAME_MS = 40;
+    private const FRAME_MS = 50;
     private const EDGE_DEPTH = 8;
     private const CENTERED = Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER;
 
